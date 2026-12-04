@@ -24,3 +24,8 @@ Run `./RunTests.ps1` for the 26 current core checks. UI verification is availabl
 Current source: [src/PlexMonitor](src/PlexMonitor). [Full app guide](src/PlexMonitor/README.md) · [Change log](CHANGELOG.md).
 
 The original 1.0.4 Windows Forms implementation and its tests are preserved under `legacy/1.0.4`. The current executable is attached to the release rather than stored in Git because it exceeds GitHub's 100 MiB Git file limit. No credentials, settings, logs, or runtime caches are included in the source tree.
+
+
+## CYD companion
+
+The ESP32-2432S028R companion is in [`cyd/`](cyd/README.md). CYD **1.0.2** includes a 180-degree landscape display/touch rotation, rear green/red online status LED, Now Playing and bandwidth telemetry, and a Windows bridge with server recovery. See [`cyd/DEVICE-BUILD.md`](cyd/DEVICE-BUILD.md) for optional local embedding of Wi-Fi/bridge settings. Credentials and personalized firmware images are excluded from Git; CI builds only a credential-free template.

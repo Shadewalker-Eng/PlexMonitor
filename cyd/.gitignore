@@ -1,0 +1,13 @@
+bridge/bin/
+bridge/obj/
+Tests/bin/
+Tests/obj/
+firmware/.pio/
+*.user
+device-settings.json
+bin/
+obj/
+__pycache__/
+*.pyc
+.vscode/
+Flash COM4.cmd

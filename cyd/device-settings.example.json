@@ -1,0 +1,6 @@
+{
+  "ssid": "YOUR_WIFI_SSID",
+  "password": "YOUR_WIFI_PASSWORD",
+  "host": "192.168.1.10:8787",
+  "key": "REPLACE_WITH_BRIDGE_PAIRING_KEY"
+}
